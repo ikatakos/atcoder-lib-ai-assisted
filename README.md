@@ -16,4 +16,4 @@ Python または Codon で書かれています。
 
 ## ライセンス
 
-[CC0 1.0 Universal](LICENSE)。著作権表示なしで自由にコピー・改変・利用できます。
+[CC0 1.0 Universal](LICENSE)

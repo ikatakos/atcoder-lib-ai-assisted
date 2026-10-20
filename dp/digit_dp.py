@@ -80,6 +80,8 @@ class DigitDP:
             ),
         )
         cnt, sm, sq = dp.count(n)
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
     """
 
     def __init__(self, trans, accept, init, base=10,

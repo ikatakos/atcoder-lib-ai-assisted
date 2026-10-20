@@ -54,6 +54,8 @@ class EulerTour:
     - Mo's algorithm でパス上のクエリを処理するなら、tour_child[first[s]:first[t]] に
       奇数回現れる頂点の集約値を管理すると、LCA を除くパス上の頂点集合になる。
       https://ei1333.hateblo.jp/entry/2017/09/11/211011
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
     """
 
     def __init__(self, n, links, root=0):

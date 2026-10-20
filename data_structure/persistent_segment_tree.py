@@ -4,7 +4,10 @@ T = TypeVar('T')
 
 
 class PersistentSegmentTree(Generic[T]):
-    """永続セグメント木。モノイド (op, e) 注入、rootsリストをtで参照。"""
+    """永続セグメント木。モノイド (op, e) 注入、rootsリストをtで参照。
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
+    """
 
     def __init__(self, array: Sequence[T], op: Callable[[T, T], T], e: T) -> None:
         n = len(array)

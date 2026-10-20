@@ -67,6 +67,8 @@ class DynamicFenwickTreeInjectable:
         可能な場合のみ有効、A[i] >= identity 前提）。
     binary_search(f)
         ``f(i, sum([lo, i)))`` の True→False 境界の index を得る。
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
     """
 
     def __init__(self, n, identity, operation, inverse, lo=0):

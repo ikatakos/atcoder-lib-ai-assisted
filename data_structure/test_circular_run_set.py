@@ -4,7 +4,10 @@ from circular_run_set import CircularRunSet
 
 
 def naive_intervals(s, m):
-    """S の円環上の極大区間を素朴に求める(またぐものは r > M で表現)"""
+    """S の円環上の極大区間を素朴に求める(またぐものは r > M で表現)
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
+    """
     if not s:
         return []
     if len(s) == m:

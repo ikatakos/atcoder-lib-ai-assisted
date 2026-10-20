@@ -74,7 +74,10 @@ def _lcp_pat(s, i, t, start):
 
 
 class SAMatcher:
-    """sa と lcp を前計算し、複数パターンの含有判定を高速に行う。"""
+    """sa と lcp を前計算し、複数パターンの含有判定を高速に行う。
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
+    """
 
     def __init__(self, s, sa, lcp):
         self.s = s

@@ -37,6 +37,11 @@ class _SparseTableMin:
 
 
 class FirstOccurrence:
+    """部分文字列 s[i:i+k] と同じ文字列が最初に出現する index を求める。
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
+    """
+
     def __init__(self, sa, lcp):
         """
         sa  = suffix_array(s)   (長さ n)

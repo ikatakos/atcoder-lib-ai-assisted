@@ -10,6 +10,8 @@ class CountedRangeManager:
     ranges: 区間の左端 l の昇順リスト（区間同士は互いに素かつ非隣接）
     r_of:   l -> r
     cnt:    各整数の個数
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
     """
 
     def __init__(self, a=()):

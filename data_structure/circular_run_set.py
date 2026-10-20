@@ -24,6 +24,8 @@ class CircularRunSet:
     - add(x) / remove(x) は O(log (区間数))
     - 区間数・要素数はインクリメンタルに管理しているので取得は O(1)
     - M が大きく S が疎でも、区間数に比例したメモリしか使わない
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
     """
 
     def __init__(self, m, values=None):

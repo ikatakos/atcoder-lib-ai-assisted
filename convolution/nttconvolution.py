@@ -10,6 +10,8 @@ class NttConvolution:
         c = ntt.convolution_all([a, b, c, d])
         ntt.ntt(a)   # in-place forward transform
         ntt.intt(a)  # in-place inverse transform
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
     """
 
     _roots: list[int]

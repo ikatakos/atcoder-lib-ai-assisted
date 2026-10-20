@@ -25,6 +25,8 @@ class MultiDimCumSum:
         全軸に沿って累積和を取る。
     sum(lo, hi)
         半開直方体 [lo, hi) 内の総和を得る(build 後)。範囲外は clamp。
+
+    library: https://github.com/ikatakos/atcoder-lib-ai-assisted
     """
 
     def __init__(self, dims):
